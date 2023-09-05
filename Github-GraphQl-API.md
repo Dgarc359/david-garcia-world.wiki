@@ -1,0 +1,1 @@
+Decided not to use graphql API because I need to authenticate with a personal access token. I don't want client side visits to the page to trigger requests to github using a PAT, at the moment of writing this page.
